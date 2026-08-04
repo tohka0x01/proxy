@@ -1,0 +1,14 @@
+# Local and sensitive files
+.env
+.env.*
+!.env.example
+*.local.yaml
+*.local.yml
+private/
+secrets/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
